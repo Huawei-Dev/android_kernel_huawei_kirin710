@@ -25955,6 +25955,8 @@
 		support_lcd_type = "LCDKIT";
 		iovcc_ctrl_mode = <0x1>;
 		lcd-bl-common-ic-support = <0x1>;
+		lcd-bl-ic-name = "hw_lm36274";
+		lcd-bias-ic-name = "default";
 	};
 
 	aod {
